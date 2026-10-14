@@ -1,0 +1,39 @@
+# 💙 Meu Portfólio
+
+Portfólio pessoal desenvolvido durante o **Programa Trilhas**, utilizando HTML e CSS, com design criado no Figma.
+
+O site apresenta um pouco sobre mim, meus projetos, certificados e redes sociais.
+
+## 🚀 Projetos
+
+- **BookSpace:** biblioteca virtual para organizar livros e leituras. [Acessar](https://ralijoy.github.io/Bookspace/)
+- **MontTech PCs:** site de montagem de computadores e cálculo de orçamento. [Acessar](https://site-teste-2-alpha.vercel.app/)
+
+## 🛠️ Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- Figma
+- Git e GitHub
+
+## 💻 Como executar o projeto
+
+1. Clone o repositório:
+
+   ```bash
+   git clone https://github.com/Ralijoy/portfolio_trilhas.git
+   ```
+
+2. Abra a pasta do projeto no Visual Studio Code.
+3. Abra o arquivo `index.html` no navegador ou utilize a extensão **Live Server**.
+
+Não é necessário instalar dependências.
+
+## 📬 Contato
+
+- [GitHub](https://github.com/Ralijoy)
+- [LinkedIn](https://www.linkedin.com/in/joana-ribeiro-da-silva-891535300/)
+
+---
+
+Desenvolvido por **Joana Ribeiro da Silva** 💙
